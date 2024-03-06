@@ -5,7 +5,14 @@ It successfully accomplishes several very difficult tasks, including:
 * Parsing a `WfSpec` and displaying it on the screen
 * Parsing a `WfRun` and displaying it, and also highlighting the nodes that have already been run.
 * Displaying a `TaskRun` node inside a `WfRun`. This is very well-done and also tricky.
-* Running a 
+  * Displaying multiple `TaskAttempts`
+  * Displaying the status/output of each attempt
+  * Displaying stacktraces/errors/failures
+* Displaying a `UserTaskRun` inside a `WfRun`.
+  * Audit log
+  * Output/results
+  * Ownership
+  * Fields
 
 ## Features to Fix
 
@@ -39,3 +46,6 @@ The `WaitForThreads` NodeRun should show the status of all of the child `ThreadR
 
 ### `WorkflowEvent` Nodes
 PR #696 introduced the concept of `WorkflowEvent`, in which a `Node` can throw a `WorkflowEvent`. When you click on a `WORKFLOW_EVENT` `NodeRun`, you should be able to see the content of the `WorkflowEvent` that was thrown.
+
+### `UserTaskRun` Events/Triggers
+User Tasks have the concept of "Reminder Tasks" which allow engineering teams to schedule tasks to be executed upon certain lifeccyle hooks. These lifecycle hooks are not shown in the current user task sidepanel, nor are the `TaskRun`s that are scheduled.
