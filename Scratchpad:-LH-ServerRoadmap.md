@@ -20,6 +20,10 @@ This is a scratchpad for things we will add to our internal runtime to improve s
 
 ## Strong Types
 
+## Principals
+
+### Supporting mTLS Principals
+
 ## Workflow Operations
 
 ### Changing Retention Policy
